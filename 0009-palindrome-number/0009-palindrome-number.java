@@ -10,7 +10,7 @@ class Solution {
             int d = n%10;
             sum = sum*10 + d;
             n = n/10;
-            // System.out.println(d+" - "+sum+" - "+n);
+        
         }
         return sum == x;
     }
