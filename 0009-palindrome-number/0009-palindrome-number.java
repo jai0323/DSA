@@ -13,9 +13,6 @@ class Solution {
             n = n/10;
             // System.out.println(d+" - "+sum+" - "+n);
         }
-        if(sum == x){
-            return true;
-        }
-        return false;
+        return sum == x;
     }
 }
