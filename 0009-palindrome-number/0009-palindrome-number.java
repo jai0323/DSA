@@ -5,7 +5,6 @@ class Solution {
         }
 
         int n = x;
-        int i = 0;
         int sum = 0;
         while(n>0){
             int d = n%10;
